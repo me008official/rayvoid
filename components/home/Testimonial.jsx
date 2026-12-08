@@ -56,6 +56,7 @@ export default function Testimonial() {
   return (
     <section
       aria-labelledby="testimonials-heading"
+      data-scroll-reveal
       className="w-full px-5 py-20 sm:px-8 lg:py-28"
     >
       <div className="mx-auto grid w-full max-w-[1200px] gap-10">

@@ -28,6 +28,8 @@ The admin area verifies accounts against the MySQL `admin_users` table and works
 
 The password is stored as a bcrypt hash, and only accounts with the `admin` role can sign in. Keep these values server-only; do not prefix them with `NEXT_PUBLIC_`. Ensure the MySQL user configured in `DB_USER` has permission to create tables. Truecaller sign-in is no longer used.
 
+Set `DB_HOST`, `DB_USER`, `DB_PASSWORD`, and `DB_NAME` for the MySQL connection, and optionally `DB_PORT` (default `3306`). Database connections use TLS 1.2 or newer with certificate verification. For a local MySQL server that does not support TLS, set `DB_SSL=false`.
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More

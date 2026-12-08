@@ -45,7 +45,7 @@ export default function Services() {
     return (
         <div className='w-full flex justify-center items-center '>
             <div className="main w-full justify-center px-2 grid gap-16 mt-12 md:mt-0">
-                <div className="service-hero w-full h-[60vh] grid md:grid-cols-2 justify-center items-center ">
+                <div data-scroll-reveal className="service-hero w-full h-[60vh] grid md:grid-cols-2 justify-center items-center ">
                     <div className="left max-w-[500px]">
                         <div className="main-service-head  grid gap-6 max-w-[500px] ">
                             <div className="main-landing-content  text-4xl font-medium  ">
@@ -76,7 +76,7 @@ export default function Services() {
                         </div>
                         <div className="services w-full  justify-center grid md:grid-cols-2 py-10 gap-8 ">
                             {services.map((data) => (
-                                <div key={data.title} className="center w-full grid content-start gap-5 max-w-[550px] relative overflow-hidden p-6 ">
+                                <div key={data.title} data-scroll-reveal className="center w-full grid content-start gap-5 max-w-[550px] relative overflow-hidden p-6 ">
                                     <div className="img-section">
                                         <Image src={data.img} width={500} height={300} className="w-full h-80 object-cover " alt={data.title} />
                                     </div>

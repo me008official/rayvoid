@@ -38,12 +38,18 @@ export default function Landing() {
     ]
     return (
         <div className="w-full">
-            <div className="w-full flex items-center justify-center h-[720px]">
-                <div className="left h-full w-full md:flex items-center justify-center relative z-0 hidden">
-                    <div className="image-section w-full h-full">
-                        <Image src={"/brnad-landing-image.png"} width={500} height={500} className='w-full flex h-full object-cover' alt='RAYVOID digital agency for SEO and website design' />
+            <Image src={"/maina.gif"} alt='Rayvoid-main-landing-page-background' className='w-full h-full object-cover absolute z-[-500]' width={1000} height={1000} />
+            <div className="w-full grid items-center justify-center h-screen ">
+                <div className="right w-full flex  absolute right-0 bottom-12  items-end justify-between px-2 md:px-8 gap-8 text-white bottom-0 ">
+                    <div data-scroll-reveal className="main-landing-content   font-medium text-white text-start max-w-[650px] grid gap-6">
+                        <h1 className="heading font-medium text-5xl ">
+                            Website <span >Development</span> App Development, <span>SEO &  Digital Marketing</span>   Services in Siliguri
+                        </h1>
+                        <div className="heading-desck font-sm ">
+                            <p>RAYVOID helps businesses in Siliguri and nearby regions grow with custom website development, local SEO, Google Ads, social media marketing and scalable web app solutions.</p>
+                        </div>
                     </div>
-                    <div className="grid absolute right-6 max-w-[400px] gap-4 bottom-6">
+                    <div data-scroll-reveal className="grid   max-w-[400px] gap-4">
                         <div className="desc bg-white/10 backdrop-blur-3xl p-3 text-white ">
                             <p>Thoughtful web design, SEO strategy and digital marketing systems built to help businesses grow visibility and revenue online.</p>
                         </div>
@@ -51,32 +57,6 @@ export default function Landing() {
                             <p>SEO agency and digital growth partner in Siliguri</p>
                             <Button className={'bg-transparent text-white border-white '} >See services</Button>
                         </div>
-                    </div>
-                </div>
-                <div className="right w-full grid items-center justify-start px-2 md:px-8 gap-8">
-                    <div className="main-landing-content  text-4xl font-medium max-w-[500px]  ">
-                        <h1 className="heading font-medium">
-                            Website <span className='font-aclonica text-primary'>Development</span> , App Development, <span className='font-aclonica text-primary'>SEO &  Digital Marketing</span>   Services in Siliguri
-                        </h1>
-                    </div>
-                    <div className="heading-buttons flex gap-6">
-                        <Button className={"py-5 px-3 text-md"}>About <span className='font-aclonica'>Rayvoid</span> </Button>
-                        <Button variant='outline' className={"py-5 px-3 text-md"}>Book A Strategy Call</Button>
-                    </div>
-                    <div className="heading-desck max-w-[420px]">
-                        <p>RAYVOID helps businesses in Siliguri and nearby regions grow with custom website development, local SEO, Google Ads, social media marketing and scalable web app solutions.</p>
-                    </div>
-                    <div className="some-tools flex flex-wrap  gap-2 w-full max-w-[500px]">
-                        {
-                            toolList?.map((data,index)=>(
-                                <div className="tool border w-fit rounded-full flex items-center gap-2 p-2 hover:bg-primary duration-800 cursor-pointer hover:text-white" key={index}>
-                                    <Image src={data.src} alt={data.label} width={500} height={500} className='h-6 w-6'/>
-                                    <div className="label text-[14px]">
-                                        {data.label}
-                                    </div>
-                                </div>
-                            ))
-                        }
                     </div>
                 </div>
             </div>

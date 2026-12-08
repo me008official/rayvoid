@@ -2,7 +2,7 @@ import Footer from '@/components/home/fixed/Footer'
 import Header from '@/components/home/fixed/Header'
 import Landing from '@/components/home/Landing'
 import MyImpact from '@/components/home/MyImpact'
-import Project from '@/components/home/Project'
+import Project from '@/components/home/Project' 
 import Testimonial from '@/components/home/Testimonial'
 import React from 'react'
 
@@ -82,10 +82,11 @@ export default function page() {
       <Header />
       <Landing />
       <MyImpact />
+
       <Project />
       <Testimonial />
 
-      <section id="faq" className="mx-auto w-full max-w-[1200px] px-5 py-20 md:px-0">
+      <section id="faq" data-scroll-reveal className="mx-auto w-full max-w-[1200px] px-5 py-20 md:px-0">
         <div className="mb-10 max-w-2xl">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.22em] text-primary">
             Frequently asked questions

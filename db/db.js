@@ -1,17 +1,23 @@
-import mysql from 'mysql2/promise';
 
-let pool;
-// console.log(process.env.DB_HOST);
-if (!global._mysqlPool) {
-  global._mysqlPool = mysql.createPool({
+import mysql from "mysql2/promise";
+
+const globalForPool = globalThis;
+
+const pool =
+  globalForPool.vsqlPool ??
+  mysql.createPool({
     host: process.env.DB_HOST,
+    port: Number(process.env.DB_PORT ?? 3306),
     user: process.env.DB_USER,
     password: process.env.DB_PASSWORD,
     database: process.env.DB_NAME,
-    port: parseInt(process.env.DB_PORT || '3306'),
+    waitForConnections: true,
+    connectionLimit: 10,
+    queueLimit: 0,
   });
-}
 
-pool = global._mysqlPool;
+if (process.env.NODE_ENV !== "production") {
+  globalForPool.vsqlPool = pool;
+}
 
 export default pool;

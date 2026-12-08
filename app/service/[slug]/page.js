@@ -141,7 +141,7 @@ export default async function ServicePage({ params }) {
           {" / "}
           <span aria-current="page">{title}</span>
         </nav>
-        <article>
+        <article data-scroll-reveal>
           <h1 className="mb-6 text-4xl font-aclonica">{title}</h1>
           <p className="max-w-3xl whitespace-pre-line text-lg leading-8 text-gray-600">
             {description}
